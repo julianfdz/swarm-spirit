@@ -1,73 +1,96 @@
-# Welcome to your Lovable project
+# NetherNet Hub
 
-## Project info
+quiero crear un nuevo proyecto desde 0, se llama nethernet y es una aplicacion pensada para gestionar una red de agntes ia de empelados digitales para una empresa u organizicon tengo el prompt que me ha sacado chatpgt pero solo tienes que cogerlo como inspiracion : Build a very simple, clean web admin panel for a product called “NetherNet”.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Concept:
 
-## How can I edit this code?
+NetherNet is “A network of digital workers” (daemons). Each daemon is a background process/agent that stays alive, waits for triggers, runs tasks, and reports status/logs. This first version is only a watcher/monitor dashboard (no complex setup, no heavy configuration).
 
-There are several ways of editing your application.
+Slogan (show it under the title):
 
-**Use Lovable**
+“A network of digital workers.”
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Design:
 
-Changes made via Lovable will be committed automatically to this repo.
+- Minimal, cyberpunk-inspired but NOT dark/edgy: light background, subtle neon accents, lots of whitespace.
 
-**Use your preferred IDE**
+- Very easy UI: big headings, big buttons, clear labels.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Responsive layout.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+App structure (single page is fine):
 
-Follow these steps:
+1) Top header:
+
+   - Left: “NetherNet”
+
+   - Under it (small): “A network of digital workers.”
+
+   - Right: a simple status pill: “System: Online” (green) or “Degraded” (yellow)
+
+2) Main content:
+
+   - Section title: “Daemon Watcher”
+
+   - A simple search bar: “Search daemons…”
+
+   - Three filter chips: All / Running / Sleeping / Error
+
+3) Daemon list (table or cards, keep it simple):
+
+   For each daemon show:
+
+   - Name (e.g., “news-scraper”, “formatter”, “publisher”, “n8n-trigger”)
+
+   - Status badge: Running / Sleeping / Error
+
+   - Last run time (mock data)
+
+   - Next trigger (mock data)
+
+   - Small actions: “View logs” button
+
+4) Right side (or modal) when clicking “View logs”:
+
+   - A very simple log viewer with last 20 lines (mock data)
+
+   - Buttons: “Restart daemon”, “Stop”, “Start” (only UI, no real backend needed)
+
+Data:
+
+- Use mock data (8–12 daemons).
+
+- Include a small “Last updated: just now” text.
+
+Tech:
+
+- Use a modern stack (React + simple components). No authentication. No backend.
+
+- Keep code clean and minimal.
+
+Goal:
+
+Generate the UI only: a simple first panel that visually communicates “watching a network of daemons” without complexity.
+
+;; basciamente ahora mismo de momento quiero una vista / que sea una pequeña landing que decriba el concepto y tal pero muiy muy simple y un boton de login que te lleve de momento sin nada de bbdd ni nada simplemente te lleve ya a la app donde tenemos una vista solo de momento en la que salen los swam, que son enjambres, pinchas en u swarm y te salen los daemons de ese swarm que basicamente quiero que sean como celdas tipo cards pero sin margin que representen con pixelart a  ese empelado daemon y entras en cada uno y ves su prompt, unicamente haz eso y nada mas . crea estos swarm de ejemplo con mock data y 3 o 4 daemons por swarm de ejemplo para que se entienda el mpv, para eso me tienes que poner un swam concreto de caso de ejemplo que es el diario de ia de alcatnarilla que un peridodico digital que basciament es full ia, tiene un agente que screpea noticas relaciones con alcntarilla otro que coge eso y crea un articulo y otro que procesa ese articulo y lo sube all bbdd y otro que es el programador, pero todo datos mock y estetica cyberpunk
+
+This project was built with [Lovable](https://lovable.dev).
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a71c8f1b-2802-4b86-ae85-6737406e8d0e).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
